@@ -30,7 +30,7 @@ export const ADS = {
   bannerMobile: process.env.ADSTERRA_BANNER_320_KEY ?? '81269ea987f65d435c75a960028c2dd6',
   // Google AdSense publisher id; loads adsbygoogle.js in <head> on every page.
   // Add the domain in AdSense and keep public/ads.txt in sync before turning this on.
-  adsenseClient: process.env.ADSENSE_CLIENT ?? '',
+  adsenseClient: process.env.ADSENSE_CLIENT ?? 'ca-pub-2064097423196218',
 };
 
 export const SITE_NAME = 'GILLA VR Map Wiki';
